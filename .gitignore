@@ -1,0 +1,15 @@
+# секреты и токены
+.env
+secrets.txt
+*.env
+
+# python мусор
+__pycache__/
+*.pyc
+
+# системные файлы
+.DS_Store
+Thumbs.db
+
+# colab / временные
+.ipynb_checkpoints/
